@@ -573,7 +573,7 @@
   "modelCreatedDate": "2025-08-01T00:00:00Z"
  },
  "literature": {
-  "count": 483,
+  "count": 484,
   "papers": [
    {
     "pmid": "42936142",
@@ -587,6 +587,19 @@
     "journal": "Cytotechnology",
     "year": "2026",
     "date": "2026 Dec"
+   },
+   {
+    "pmid": "43135716",
+    "title": "Correction: RECQL4, negatively regulated by miR-10a-5p, facilitates cell proliferation and invasion via MAFB in ovarian cancer",
+    "authors": [
+     "Guo L",
+     "Li Y",
+     "Zhao C",
+     "et al."
+    ],
+    "journal": "Front Oncol",
+    "year": "2026",
+    "date": "2026"
    },
    {
     "pmid": "42697600",
@@ -1075,18 +1088,6 @@
     "journal": "Front Immunol",
     "year": "2025",
     "date": "2025"
-   },
-   {
-    "pmid": "40819286",
-    "title": "Unilateral loss of recql4 function in Xenopus laevis tadpoles leads to ipsilateral ablation of the forelimb, hypoplastic Meckel's cartilage, and vascular defects",
-    "authors": [
-     "Beck CW",
-     "Reily-Bell M",
-     "Bicknell LS"
-    ],
-    "journal": "G3 (Bethesda)",
-    "year": "2025",
-    "date": "2025 Oct 8"
    }
   ],
   "query": "RECQL4[tiab] OR RECQ4[tiab] OR \"RecQ4\"[tiab]"

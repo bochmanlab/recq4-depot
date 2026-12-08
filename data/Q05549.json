@@ -1001,7 +1001,8 @@
     "systematic": "YDR291W",
     "sgdid": "S000002699",
     "experiments": [
-     "Co-fractionation"
+     "Co-fractionation",
+     "Reconstituted Complex"
     ]
    },
    {
@@ -3618,13 +3619,13 @@
    "ZRT3"
   ],
   "genetic_count": 2090,
-  "interaction_rows": 2777,
+  "interaction_rows": 2778,
   "summary": {
    "name_description": "Homologous to RecQ protein",
    "description": "3'-5' DNA helicase of conserved RecQ family; involved in interstrand crosslink repair, nucleotide-excision repair, telomerase-independent telomere maintenance; binds telomeres, modulates telomerase activity with Pif1p, inhibits telomere addition to dsDNA breaks; lacks ssDNA annealing and strand exchange activities; N-terminal domain has DNA-binding site needed for repair of DNA inter-strand crosslinks; human homolog RecQL4 is involved in Rothmund-Thomson, Baller-Gerold and RAPADILINO syndromes",
    "paragraph": null,
    "protein_summary": "N-terminal domain of Hrq1 helicase houses DNA-binding site important for repair of DNA inter-strand crosslinks",
-   "phenotype_summary": null,
+   "phenotype_summary": "HRQ1/YDR291W is a non-essential gene in reference strain S288C; null mutant displays decreased utilization of glucose as a carbon source, decreased utilization of ammonium and allantoin as nitrogen sources, increased competitive fitness in minimal medium and in the presence of ethanol, abnormal accumulation of polyphosphate, increased replicative lifespan, and abnormal chromosome/plasmid maintenance; null mutant shows decreased resistance to numerous chemicals, including mitomycin C, diepoxybutane, caffeine, and cisplatin, but increased resistance to toxaphene and trichothecene; in W303, null mutant displays decreased resistance to cisplatin",
    "regulation_summary": null,
    "regulation": [],
    "former_names": [],
