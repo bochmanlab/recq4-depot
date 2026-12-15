@@ -573,7 +573,7 @@
   "modelCreatedDate": "2025-08-01T00:00:00Z"
  },
  "literature": {
-  "count": 484,
+  "count": 487,
   "papers": [
    {
     "pmid": "42936142",
@@ -587,6 +587,32 @@
     "journal": "Cytotechnology",
     "year": "2026",
     "date": "2026 Dec"
+   },
+   {
+    "pmid": "43154022",
+    "title": "Germline variants in patients with oral squamous cell carcinoma: An in silico reassessment of pathogenicity",
+    "authors": [
+     "Dutra MJ",
+     "Morales-Pison S",
+     "Schuch LF",
+     "et al."
+    ],
+    "journal": "Arch Oral Biol",
+    "year": "2026",
+    "date": "2026 Nov 28"
+   },
+   {
+    "pmid": "43179136",
+    "title": "Genome-wide mapping of helicase-generated ssDNA reveals Hrq1 activity at RNA polymerase III-transcribed genes",
+    "authors": [
+     "Regmi S",
+     "Alsulaiti N",
+     "Darling D",
+     "et al."
+    ],
+    "journal": "Nucleic Acids Res",
+    "year": "2026",
+    "date": "2026 Nov 23"
    },
    {
     "pmid": "43135716",
@@ -677,6 +703,19 @@
     "journal": "Nucleic Acids Res",
     "year": "2026",
     "date": "2026 Sep 7"
+   },
+   {
+    "pmid": "43160891",
+    "title": "The molecular crosstalk between RECQ helicases and associated proteins in human genetic disorders",
+    "authors": [
+     "Reddy Y",
+     "Joshi G",
+     "Mahapatra S",
+     "et al."
+    ],
+    "journal": "J Genet Eng Biotechnol",
+    "year": "2026",
+    "date": "2026 Sep"
    },
    {
     "pmid": "42567513",
@@ -1050,44 +1089,6 @@
     "journal": "J Neuropathol Exp Neurol",
     "year": "2025",
     "date": "2025 Dec 1"
-   },
-   {
-    "pmid": "41233405",
-    "title": "SF3B6 promotes the oncogenic phenotypes of MDA-MB-231 cells by extensively interacting with and regulating transcripts expression and alternative splicing",
-    "authors": [
-     "Yuan C",
-     "Gao Y",
-     "Huang Y",
-     "et al."
-    ],
-    "journal": "Sci Rep",
-    "year": "2025",
-    "date": "2025 Nov 13"
-   },
-   {
-    "pmid": "41333505",
-    "title": "Anesthetic Management of a Child With Rothmund-Thomson Syndrome for Major Orthopedic Surgery",
-    "authors": [
-     "Cabete S",
-     "Neves SS",
-     "Duarte S"
-    ],
-    "journal": "Cureus",
-    "year": "2025",
-    "date": "2025 Nov"
-   },
-   {
-    "pmid": "41169384",
-    "title": "Plasma exosomal lncRNA-related signatures define molecular subtypes and predict survival and treatment response in hepatocellular carcinoma",
-    "authors": [
-     "Zhong F",
-     "Yao F",
-     "Wang XL",
-     "et al."
-    ],
-    "journal": "Front Immunol",
-    "year": "2025",
-    "date": "2025"
    }
   ],
   "query": "RECQL4[tiab] OR RECQ4[tiab] OR \"RecQ4\"[tiab]"

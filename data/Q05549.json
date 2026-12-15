@@ -248,8 +248,21 @@
   "modelCreatedDate": "2025-08-01T00:00:00Z"
  },
  "literature": {
-  "count": 30,
+  "count": 31,
   "papers": [
+   {
+    "pmid": "43179136",
+    "title": "Genome-wide mapping of helicase-generated ssDNA reveals Hrq1 activity at RNA polymerase III-transcribed genes",
+    "authors": [
+     "Regmi S",
+     "Alsulaiti N",
+     "Darling D",
+     "et al."
+    ],
+    "journal": "Nucleic Acids Res",
+    "year": "2026",
+    "date": "2026 Nov 23"
+   },
    {
     "pmid": "42755368",
     "title": "DNA binding contributes to dominant-negative effects of a catalytically inactive RecQ4-family helicase",
@@ -3623,7 +3636,7 @@
   "summary": {
    "name_description": "Homologous to RecQ protein",
    "description": "3'-5' DNA helicase of conserved RecQ family; involved in interstrand crosslink repair, nucleotide-excision repair, telomerase-independent telomere maintenance; binds telomeres, modulates telomerase activity with Pif1p, inhibits telomere addition to dsDNA breaks; lacks ssDNA annealing and strand exchange activities; N-terminal domain has DNA-binding site needed for repair of DNA inter-strand crosslinks; human homolog RecQL4 is involved in Rothmund-Thomson, Baller-Gerold and RAPADILINO syndromes",
-   "paragraph": null,
+   "paragraph": "HRQ1/YDR291W encodes a 3'-5' DNA helicase activity involved in DNA duplex unwinding and DNA strand renaturation; it has role in nucleotide-excision repair, interstrand cross-link repair, and positive regulation of nuclease activity. The gene is located on the right arm of chromosome IV, with a 3,234-nucleotide coding sequence carrying five nonsynonymous SNPs. N-terminal domain of Hrq1 helicase houses DNA-binding site important for repair of DNA inter-strand crosslinks. Hrq1p interacts physically with proteins involved in rRNA processing, and HRQ1 shows genetic interactions with genes involved in transcription by RNA polymerase II. In the S288C reference strain, HRQ1 is non-essential; null mutants are viable but display decreased utilization of glucose as a carbon source, decreased utilization of ammonium and allantoin as nitrogen sources, increased competitive fitness in minimal medium and in the presence of ethanol, abnormal accumulation of polyphosphate, increased replicative lifespan, and abnormal chromosome/plasmid maintenance. Null mutants show decreased resistance to numerous chemicals, including mitomycin C, diepoxybutane, caffeine, and cisplatin, but increased resistance to toxaphene and trichothecene. In W303, null mutants display decreased resistance to cisplatin. Yeast HRQ1 is homologous to human RECQL4, and has been used to study Rothmund-Thomson, Baller-Gerold, and rapadilino syndromes, as well as overexpression of RECQL4 in breast cancer.",
    "protein_summary": "N-terminal domain of Hrq1 helicase houses DNA-binding site important for repair of DNA inter-strand crosslinks",
    "phenotype_summary": "HRQ1/YDR291W is a non-essential gene in reference strain S288C; null mutant displays decreased utilization of glucose as a carbon source, decreased utilization of ammonium and allantoin as nitrogen sources, increased competitive fitness in minimal medium and in the presence of ethanol, abnormal accumulation of polyphosphate, increased replicative lifespan, and abnormal chromosome/plasmid maintenance; null mutant shows decreased resistance to numerous chemicals, including mitomycin C, diepoxybutane, caffeine, and cisplatin, but increased resistance to toxaphene and trichothecene; in W303, null mutant displays decreased resistance to cisplatin",
    "regulation_summary": null,
@@ -3640,10 +3653,10 @@
     "rapadilino syndrome"
    ],
    "literature": {
-    "primary_count": 25,
+    "primary_count": 26,
     "additional_count": 7,
     "review_count": 5,
-    "total_count": 67
+    "total_count": 68
    },
    "systematic": "YDR291W"
   },
